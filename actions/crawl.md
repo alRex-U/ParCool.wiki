@@ -1,6 +1,6 @@
 # Crawl
 
-![Crawl](wiki/resources/actions/Crawl.png)
+![Crawl](https://github.com/alRex-U/ParCool/wiki/resources/actions/Crawl.png)
 
 You can crawl everywhere and go through narrow course.
 Of course, ParCool has dedicated animation for crawl!
@@ -18,7 +18,7 @@ There are derived skill called [Slide](#slide). Please see below section.
 
 ## Slide
 
-![Slide](wiki/resources/actions/Slide.png)
+![Slide](https://github.com/alRex-U/ParCool/wiki/resources/actions/Slide.png)
 
 **Slide** is an action derived from [Crawl](crawl.md). You can go through narrow space quickly.
 

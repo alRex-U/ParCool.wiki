@@ -1,6 +1,6 @@
 # Horizontal Wall Run
 
-![H wall run](wiki/resources/actions/HorizontalWallRun.png)
+![H wall run](https://github.com/alRex-U/ParCool/wiki/resources/actions/HorizontalWallRun.png)
 
 You can run horizontally sticking to wall.
 

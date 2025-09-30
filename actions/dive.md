@@ -1,6 +1,6 @@
 # Dive
 
-![Dive](wiki/resources/actions/Dive.png)
+![Dive](https://github.com/alRex-U/ParCool/wiki/resources/actions/Dive.png)
 
 ParCool has special jumping animation: **Diving**. Let's see it by third-person view.
 
@@ -22,7 +22,7 @@ This can be also started in air, although enough falling time.
 
 ## Sky Dive
 
-![Sky dive](wiki/resources/actions/SkyDive.png)
+![Sky dive](https://github.com/alRex-U/ParCool/wiki/resources/actions/SkyDive.png)
 
 By pressing jump key again while doing [Dive](#dive), you can do a variant of Dive : **Sky Dive**.
 

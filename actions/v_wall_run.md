@@ -1,6 +1,6 @@
 # Wall Run
 
-![Wall Run](wiki/resources/actions/VerticalWallRun.png)
+![Wall Run](https://github.com/alRex-U/ParCool/wiki/resources/actions/VerticalWallRun.png)
 
 **Wall Run** is a technique to jump vertically using a wall, to get over it.
 

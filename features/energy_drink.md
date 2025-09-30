@@ -20,18 +20,18 @@ side effects.
 
 #### [Awkward Potion] + [Nether Quartz]
 
-![energy drink recipe 1](wiki/resources/recipes/brewing_energy_drink_1.png)
+![energy drink recipe 1](https://github.com/alRex-U/ParCool/wiki/resources/recipes/brewing_energy_drink_1.png)
 
 #### [Poor Quality Energy Drink] + [Nether Quartz]
 
-![energy drink recipe 2](wiki/resources/recipes/brewing_energy_drink_2.png)
+![energy drink recipe 2](https://github.com/alRex-U/ParCool/wiki/resources/recipes/brewing_energy_drink_2.png)
 
 ### Poor Quality Energy Drink
 
 #### [Awkward Potion] + [Chicken]
 
-![poor energy drink recipe 1](wiki/resources/recipes/brewing_poor_energy_drink_1.png)
+![poor energy drink recipe 1](https://github.com/alRex-U/ParCool/wiki/resources/recipes/brewing_poor_energy_drink_1.png)
 
 #### [Awkward Potion] + [Poisonous Potato]
 
-![poor energy drink recipe 2](wiki/resources/recipes/brewing_poor_energy_drink_2.png)
+![poor energy drink recipe 2](https://github.com/alRex-U/ParCool/wiki/resources/recipes/brewing_poor_energy_drink_2.png)

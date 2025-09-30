@@ -24,23 +24,23 @@ There are 2 types zipline hook. Wooden one and one made by Iron.
 
 #### Wooden Zipline Hook
 
-![Wooden hook](wiki/resources/recipes/wooden_hook.png)
+![Wooden hook](https://github.com/alRex-U/ParCool/wiki/resources/recipes/wooden_hook.png)
 
 - you can use any kind of logs for this recipe
 
 #### Iron Zipline Hook
 
-![Iron hook](wiki/resources/recipes/iron_hook.png)
+![Iron hook](https://github.com/alRex-U/ParCool/wiki/resources/recipes/iron_hook.png)
 
 Zipline hook is possible to be placed not only on below of blocks, but also top and side of the blocks.
 
-![Zipline example](wiki/resources/zipline_hook_example.png)
+![Zipline example](https://github.com/alRex-U/ParCool/wiki/resources/zipline_hook_example.png)
 
 ### Zipline Rope
 
 Did you place hooks? Then next let's craft **Zipline Rope**.
 
-![rope recipe](wiki/resources/recipes/zipline_rope.png)
+![rope recipe](https://github.com/alRex-U/ParCool/wiki/resources/recipes/zipline_rope.png)
 
 #### Dyeing
 
@@ -55,7 +55,7 @@ Use the item while sneaking to change rope tension.
 - loose
 - very loose
 
-![zipline example](wiki/resources/zipline_example.png)
+![zipline example](https://github.com/alRex-U/ParCool/wiki/resources/zipline_example.png)
 
 ---
 
@@ -81,7 +81,7 @@ You need nothing to ride zipline except enough stamina.
 Just jump to approach zipline and continue to press *Ride-Zipline* key. *Ride-Zipline* key is normally mapped to
 right-click.
 
-![riding](wiki/resources/actions/RideZipline.png)
+![riding](https://github.com/alRex-U/ParCool/wiki/resources/actions/RideZipline.png)
 
 Player accelerates by gravity. It is possible to control to some extent by yourself with movement key, but you can't go
 up too steep zipline.

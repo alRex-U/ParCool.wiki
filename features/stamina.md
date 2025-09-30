@@ -5,7 +5,7 @@ This expresses player's short-term fatigue.
 
 Stamina is displayed above saturation of hotbar.
 
-![stamina hud](wiki/resources/stamina_hud.png)
+![stamina hud](https://github.com/alRex-U/ParCool/wiki/resources/stamina_hud.png)
 
 Almost ParCool actions consume stamina, and it recovers in relatively short time while resting.
 

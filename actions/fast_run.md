@@ -1,6 +1,6 @@
 # Fast Run
 
-![Fast Running](wiki/resources/actions/FastRun.png)
+![Fast Running](https://github.com/alRex-U/ParCool/wiki/resources/actions/FastRun.png)
 
 Now you are a parkour player! so you can run faster than before.
 This is the most basic skill : **Fast Run**

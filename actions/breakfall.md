@@ -1,6 +1,6 @@
 # Breakfall
 
-![tap](wiki/resources/actions/Breakfall-Tap.png)
+![tap](https://github.com/alRex-U/ParCool/wiki/resources/actions/Breakfall-Tap.png)
 
 Parkour players often fall off from dangerous high place, so there are many techniques for safe landing.
 

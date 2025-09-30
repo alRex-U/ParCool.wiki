@@ -1,6 +1,6 @@
 # Hide in Block
 
-![Hide in block](wiki/resources/actions/HideInBlock.png)
+![Hide in block](https://github.com/alRex-U/ParCool/wiki/resources/actions/HideInBlock.png)
 
 You are parkour player, but also Minecraft player. You may sometimes encounter zombies.
 In that case, you can run, and hide in blocks too.

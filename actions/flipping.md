@@ -1,7 +1,7 @@
 # Flipping
 
-![Front Flip](wiki/resources/actions/Flipping1.png)
-![Back Flip](wiki/resources/actions/Flipping2.png)
+![Front Flip](https://github.com/alRex-U/ParCool/wiki/resources/actions/Flipping1.png)
+![Back Flip](https://github.com/alRex-U/ParCool/wiki/resources/actions/Flipping2.png)
 
 ParCool adds a special animation of jump: **Flipping**. There are 2 type of flip : front-flip and back-flip.
 
