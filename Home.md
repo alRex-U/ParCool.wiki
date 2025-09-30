@@ -10,7 +10,7 @@ Also you can read in-game guidebook "*ParCool Guide*" by installing *Patchouli* 
 
 Now you become a parkour-player. Let's run around the Minecraft World!
 
-If you are a beginner of this mod, I recommend to read [overview](overview.md)!
+If you are a beginner of this mod, I recommend to read [overview](overview)!
 
 - [Index](#index)
 - [Discord](#discord)
@@ -19,43 +19,43 @@ If you are a beginner of this mod, I recommend to read [overview](overview.md)!
 
 ## Index
 
-- [Overview for beginners](overview.md)
+- [Overview for beginners](overview)
 
 ---
 
 - Added System / Item / Facility
-  - [Stamina](features/stamina.md)
-  - [Zipline](features/zipline.md)
-  - [Energy Drink](features/energy_drink.md)
+  - [Stamina](stamina)
+  - [Zipline](zipline)
+  - [Energy Drink](energy_drink)
 - Actions
-  - [Fast Run](actions/fast_run.md)
-    - [Vault](actions/vault.md)
-    - [Fast Swim](actions/fast_run.md#fast-swim)
-    - [Horizontal Wall Run](actions/h_wall_run.md)
-  - [Breakfall](actions/breakfall.md)
-    - [Safety Tap](actions/breakfall.md#safety-tap)
-    - [Roll](actions/breakfall.md#roll)
-  - [Cling To Cliff](actions/cling_to_cliff.md)
-    - [Cat Leap](actions/catleap.md)
-    - [Wall Run](actions/v_wall_run.md)
-  - [Hang Down](actions/hang_down.md)
-  - [Climb Poles](actions/climb_poles.md)
-  - [Crawl](actions/crawl.md)
-    - [Slide](actions/crawl.md#slide)
-  - [Charge Jump](actions/charge_jump.md)
-  - [Dive](actions/dive.md)
-    - [Sky Dive](actions/dive.md#sky-dive)
-  - [Hide In Block](actions/hide_in_block.md)
-  - [Flipping](actions/flipping.md)
-  - [Dodge](actions/dodge.md)
-  - [Quick Turn](actions/quick_turn.md)
-  - [Wall Jump](actions/wall_jump.md)
-  - [Wall Slide](actions/wall_slide.md)
+  - [Fast Run](fast_run)
+    - [Vault](vault)
+    - [Fast Swim](fast_run#fast-swim)
+    - [Horizontal Wall Run](h_wall_run)
+  - [Breakfall](breakfall)
+    - [Safety Tap](breakfall#safety-tap)
+    - [Roll](breakfall#roll)
+  - [Cling To Cliff](cling_to_cliff)
+    - [Cat Leap](catleap)
+    - [Wall Run](v_wall_run)
+  - [Hang Down](hang_down)
+  - [Climb Poles](climb_poles)
+  - [Crawl](crawl)
+    - [Slide](crawl#slide)
+  - [Charge Jump](charge_jump)
+  - [Dive](dive)
+    - [Sky Dive](dive#sky-dive)
+  - [Hide In Block](hide_in_block)
+  - [Flipping](flipping)
+  - [Dodge](dodge)
+  - [Quick Turn](quick_turn)
+  - [Wall Jump](wall_jump)
+  - [Wall Slide](wall_slide)
 
 ---
 - For server-hosts, mod-packers and developers
-    - [Action Limitations](for_developer/limitations.md)
-  - [Mod API](for_developer/mod_api.md)
+    - [Action Limitations](limitations)
+  - [Mod API](mod_api)
 
 ---
 
