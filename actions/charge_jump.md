@@ -1,7 +1,7 @@
 # Charge Jump
 
-![charge jump side](../resources/actions/Charge_Jump1.png)
-![charge jump front](../resources/actions/Charge_Jump2.png)
+![charge jump side](wiki/resources/actions/Charge_Jump1.png)
+![charge jump front](wiki/resources/actions/Charge_Jump2.png)
 
 **Charge Jump** is one of ParCool skills. Jump higher by charging power.
 

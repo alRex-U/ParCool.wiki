@@ -1,6 +1,6 @@
 # Horizontal Wall Run
 
-![H wall run](../resources/actions/HorizontalWallRun.png)
+![H wall run](wiki/resources/actions/HorizontalWallRun.png)
 
 You can run horizontally sticking to wall.
 

@@ -1,6 +1,6 @@
 # Dodge
 
-![Side Roll Dodge](../resources/actions/Dodge.png)
+![Side Roll Dodge](wiki/resources/actions/Dodge.png)
 
 **Dodge** is an action for avoiding bullets or arrows. You can move quickly short distance.  
 However be careful with its cool time!

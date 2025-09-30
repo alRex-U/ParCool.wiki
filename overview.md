@@ -33,7 +33,7 @@ This expresses player's short-term fatigue.
 
 Stamina is displayed above saturation of hotbar.
 
-![stamina hud](resources/stamina_hud.png)
+![stamina hud](wiki/resources/stamina_hud.png)
 
 Almost ParCool actions consume stamina, and it recovers in relatively short time while resting.
 
@@ -46,7 +46,7 @@ You get these penalty when stamina is depleted.
 
 ## Fast Run - *The Basic Movement*
 
-![player doing fast running](resources/actions/FastRun.png)
+![player doing fast running](wiki/resources/actions/FastRun.png)
 
 Fast Run is basic movement of ParCool. You can run faster than normal sprint.
 ParCool provides dedicated animation!
@@ -60,7 +60,7 @@ key.
 
 ## Vault - *Getting over it*
 
-![player vaulting](resources/actions/SpeedVault.png)
+![player vaulting](wiki/resources/actions/SpeedVault.png)
 
 There are some actions derived from Fast Run.
 One of them is **Vault**.
@@ -80,8 +80,8 @@ It may look difficult but actually quite easy.
 
 ## Cling To Cliff - *Get over more high obstacles*
 
-![cling to cliff 1](resources/actions/ClingToCliff1.png)
-![cling to cliff 2](resources/actions/ClingToCliff2.png)
+![cling to cliff 1](wiki/resources/actions/ClingToCliff1.png)
+![cling to cliff 2](wiki/resources/actions/ClingToCliff2.png)
 
 I think there are times when you might want to climb up more high wall or obstacles.
 So it's time to use **Cling To Cliff** movement!
@@ -100,7 +100,7 @@ actions for details.
 
 ## Breakfall - Absorb falling impact
 
-![breakfall](resources/actions/Breakfall-Tap.png)
+![breakfall](wiki/resources/actions/Breakfall-Tap.png)
 
 Here's one more important feature. **Breakfall**.
 
@@ -125,7 +125,7 @@ reduction and special effects!
 
 Let me introduce you one more thing. It's **Zipline**.
 
-![ride zipline](resources/actions/RideZipline.png)
+![ride zipline](wiki/resources/actions/RideZipline.png)
 
 For use of it we have to craft some items.
 
@@ -134,8 +134,8 @@ For use of it we have to craft some items.
 First let's craft **Zipline Hook**!
 There are 2 type variants. Which do you like?
 
-![wooden hook recipe](resources/recipes/wooden_hook.png)
-![iron hook recipe](resources/recipes/iron_hook.png)
+![wooden hook recipe](wiki/resources/recipes/wooden_hook.png)
+![iron hook recipe](wiki/resources/recipes/iron_hook.png)
 
 After crafting, place the hooks positions where you want to
 
@@ -143,7 +143,7 @@ After crafting, place the hooks positions where you want to
 
 Next let's craft **Zipline Rope**.
 
-![zipline rope recipe](resources/recipes/zipline_rope.png)
+![zipline rope recipe](wiki/resources/recipes/zipline_rope.png)
 
 It is possible to change color by dyeing. Please craft it with dye items like leather armor.
 

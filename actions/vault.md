@@ -1,7 +1,7 @@
 # Vault
 
-![Speed vault](../resources/actions/SpeedVault.png)
-![Kong Vault](../resources/actions/KongVault.png)
+![Speed vault](wiki/resources/actions/SpeedVault.png)
+![Kong Vault](wiki/resources/actions/KongVault.png)
 
 **Vault** is skills used to get over obstacles like fences.  
 It's known one of actual parkour skill.

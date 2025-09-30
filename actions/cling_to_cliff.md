@@ -1,7 +1,7 @@
 # Cling to Cliff
 
-![cling from side](../resources/actions/ClingToCliff1.png)
-![cling looking side](../resources/actions/ClingToCliff2.png)
+![cling from side](wiki/resources/actions/ClingToCliff1.png)
+![cling looking side](wiki/resources/actions/ClingToCliff2.png)
 
 **Cling to Cliff** is a basic skill of ParCool. It's probably one of the most commonly used skills.
 
