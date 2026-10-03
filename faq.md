@@ -6,8 +6,6 @@
 
 Open server config and edit `enable_skill_tree` to `false`.
 
----
-
 ## Q. Can I do \*\*\*?
 
 ### A. First please check config and server config, mod api and resource/data packs.
@@ -19,8 +17,6 @@ but 60% of questions I've gotten before were possible by using config.
 
 If your problem is not solved still after that, please report your problem as suggestion for me!
 
----
-
 ## Q. Why cannot I perform *an ParCool action*?
 
 ### A. Please check config and skilltree
@@ -31,8 +27,6 @@ All actions are defaultly enabled, but you have to unlock actions in skilltree.
 Also, you cannot perform actions which are disabled by server config.
 
 Please read [Skilltree](skilltree) in guide for details.
-
----
 
 ## Q. Why I can't place blocks fast anymore by consecutively pressing right click?
 

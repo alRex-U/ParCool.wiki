@@ -1,4 +1,4 @@
-![ParCool logo](https://github.com/alRex-U/ParCool/blob/main/parcool_logo.png?raw=true)
+![ParCool logo](https://github.com/alRex-U/ParCool/blob/1.19.2/parcool_logo.png?raw=true)
 # ParCool Guide
 
 ### *Welcome to ParCool Project!*
@@ -14,15 +14,10 @@ Now you become a parkour-player. Let's run around the Minecraft World!
 
 If you are a beginner of this mod, I recommend to read [overview](overview)!
 
----
-
 ## Index
 
 - [Overview for beginners](overview)
 - [FAQ](faq)
-
----
-
 - Added System / Item / Facility
   - [Stamina](stamina)
   - [Zipline](zipline)
@@ -52,15 +47,11 @@ If you are a beginner of this mod, I recommend to read [overview](overview)!
   - [Dodge](dodge)
   - [Wall Jump](wall_jump)
   - [Slide Down](slide_down)
-
----
 - For server-hosts, mod-packers and developers
   - [Mod API](mod_api)
   - [Commands](commands)
   - [Resource pack](resource_packs)
   - [Data pack](data_packs)
-
----
 
 ## Link
 

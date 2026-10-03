@@ -10,8 +10,6 @@ This connects distant 2 points and enable players to move from one side to other
 - [Place Zipline](#placing-zipline)
 - [How to use Zipline](#how-to-use)
 
---- 
-
 ## Crafting Items
 
 Zipline is needed to place before it used. First we have to craft zipline items.
@@ -57,8 +55,6 @@ Use the item while sneaking to change rope tension.
 
 ![zipline example](https://github.com/alRex-U/ParCool/wiki/resources/zipline_example.png)
 
----
-
 ## Placing Zipline
 
 Finally, it's time to place zipline actually.
@@ -79,8 +75,6 @@ Powered zipline give acceleration bigger than gravity, so it enable you to go up
 
 As a point to note, you take damage if you use *powered zipline* without *Traceur Gloves*.  
 Please see [equipments](equipments#traceur-gloves) about how to make Traceur Gloves.
-
----
 
 ## How to use
 
