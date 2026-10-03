@@ -61,7 +61,7 @@ import com.alrex.parcool.api.stamina.AbstractLocalStamina;
 // ----------
 
 public void inYourCode() {
-    var stamina = AbstractLocalStamina.get();
+    var stamina = AbstractLocalStamina.get(player);
 
     stamina.setValue(0);
     stamina.recover(100);
@@ -78,7 +78,7 @@ import com.alrex.parcool.api.stamina.IReadableStamina;
 // ----------
 
 public void inYourCode() {
-    var stamina = IReadableStamina.get();
+    var stamina = IReadableStamina.get(player);
 
     var maxValue = stamina.max();
     var value = stamina.value();
