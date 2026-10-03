@@ -72,13 +72,21 @@ Before place zipline, please check that there are no obstacles.
 
 When you want to remove zipline, use scissors to the zipline hook.
 
+## Powered Zipline
+
+When you input redstone signal to your hook, the zipline will be *powered zipline*.  
+Powered zipline give acceleration bigger than gravity, so it enable you to go upward by zipline.
+
+As a point to note, you take damage if you use *powered zipline* without *Traceur Gloves*.  
+Please see [equipments](equipments#traceur-gloves) about how to make Traceur Gloves.
+
 ---
 
 ## How to use
 
 You need nothing to ride zipline except enough stamina.
 
-Just jump to approach zipline and continue to press *Ride-Zipline* key. *Ride-Zipline* key is normally mapped to
+Just jump to approach zipline and continue to press *Hang* key. *Hang* key is normally mapped to
 right-click.
 
 ![riding](https://github.com/alRex-U/ParCool/wiki/resources/actions/RideZipline.png)

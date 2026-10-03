@@ -14,4 +14,4 @@ The point to trigger vault in air is to jump a little before the obstacle and co
 
 ### 🖱️- How to use -
 
-- Collide with blocks while doing [Fast Run](fast_run.md)
+- Collide with blocks while doing [Fast Run](fast_run)

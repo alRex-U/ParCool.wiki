@@ -14,7 +14,7 @@ I hope you enjoy ParCool mod!
     - Basis of ParCool
 - [Vault](#vault---getting-over-it)
     - Get over obstacles quickly
-- [Cling To Cliff](#cling-to-cliff---get-over-more-high-obstacles)
+- [Hang On](#hang-on---get-over-more-high-obstacles)
     - Get over wall
 - [Breakfall](#breakfall---absorb-falling-impact)
     - Reduce falling damage
@@ -78,17 +78,17 @@ It may look difficult but actually quite easy.
 
 ---
 
-## Cling To Cliff - *Get over more high obstacles*
+## Hang On - *Get over more high obstacles*
 
 ![cling to cliff 1](https://github.com/alRex-U/ParCool/wiki/resources/actions/ClingToCliff1.png)
 ![cling to cliff 2](https://github.com/alRex-U/ParCool/wiki/resources/actions/ClingToCliff2.png)
 
 I think there are times when you might want to climb up more high wall or obstacles.
-So it's time to use **Cling To Cliff** movement!
+So it's time to use **Hang On** movement!
 
-It's easy to use. Just press *cling to cliff* key (Right Click) and touch edge of blocks.
+It's easy to use. Just press *hang* key (Right Click) and touch edge of blocks.
 
-Now you can Cling To Cliff! You can also look around while cling. Use of items is disabled.
+Now you can Hang On! You can also look around while hanging. Use of items is disabled.
 
 Additionally, You can jump up onto the block by pressing jump key. Thanks to it, it's possible even to overcome 3 block
 height obstacles!
@@ -156,4 +156,4 @@ Then let's ride on it by pressing *ride zipline* key (Right click)!
 In this page I introduced some of important features of ParCool.
 
 These are only a part of this mod. If you get interested in ParCool features, let's back and start to
-read [ParCool Guide](Introduction.md) to learn all features and techniques for faster run!
+read [ParCool Guide](Home) to learn all features and techniques for faster run!

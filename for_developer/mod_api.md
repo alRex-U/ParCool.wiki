@@ -7,103 +7,95 @@ ParCool provides API for adding support of ParCool.
 ## Installation
 
 First import ParCool into your project in some way.  
-Normally I recommend to use [Curse Maven](https://cursemaven.com/).
+Normally I recommend to use [Curse Maven](https://cursemaven.com/)
+or [Modrinth Maven](https://support.modrinth.com/en/articles/8801191-modrinth-maven).
 
-Add these sentences to your gradle buildscripts.
+Please read the linked documents for details.
 
-```groovy
-repositories {
-    maven {
-        url "https://cursemaven.com"
-    }
-}
-```
+## ParCool API
 
-```groovy
-dependencies {
-    implementation fg.deobf("curse.maven:parcool-482378:${fileid /*Edit here*/}")
-}
-```
+The classes are in packages `com.alrex.parcool.api.*` is handled as API.
 
-## Stamina API
+ParCool developer keeps the API classes without breaking changes as possible.
 
-### Get Instance
+Please feel free to report if you have problems while using them, because some APIs might not be tested enough.
+
+### Registries
+
+Currently, ParCool provides following registry items as API.
+
+- Attributes
+- BlockTags
+- MobEffects
+- Potions
+- SoundEvents
+
+### Actions API
+
+Addons developer can add additional actions.
+
+All ParCool movements are implemented as subclasses of `com.alrex.parcool.api.action.Action`.
+About how to implement them, please use ParCool internal actions as reference.
+
+All actions are included in an `ActionGroup`. ActionGroup provides group identification name, and included actions.
+
+After preparing them, please register them by using `com.alrex.parcool.api.action.RegisterParCoolActionEvent`.
+
+This event is fired on loading ParCool mod, so you have to register your handler before it's fired.
+
+ParCool also internally use this event for register default actions. Please use them as reference.
+
+### Stamina API
+
+#### Get / Set values
+
+ParCool stamina is available hosted in local client environment,
+and synchronized with remote client and server through network.
+
+You can set stamina value only in client and for local player.
+It's possible through methods of `com.alrex.parcool.api.stamina.AbstractLocalStamina`.
 
 ```java
-import com.alrex.parcool.api.Stamina;
+import com.alrex.parcool.api.stamina.AbstractLocalStamina;
 
-/*-------In your code-------*/
-Stamina instance = Stamina.get(player);
+// ----------
+
+public void inYourCode() {
+    var stamina = AbstractLocalStamina.get();
+
+    stamina.setValue(0);
+    stamina.recover(100);
+    stamina.consume(100);
+}
 ```
 
-`Stamina.get(Player)` returns `@Nullable Stamina`, so don't forget null-check.
-This method returns *null* when initialization is not done yet.
+But if what you want to do is just to get value,
+it's available also from remote client and server through `com.alrex.parcool.api.stamina.IReadableStamina`.
 
-#### Accessors
+```java
+import com.alrex.parcool.api.stamina.IReadableStamina;
 
-##### `int getValue()`
+// ----------
 
-It returns current value.
+public void inYourCode() {
+    var stamina = IReadableStamina.get();
 
-###### Caution
+    var maxValue = stamina.max();
+    var value = stamina.value();
+    boolean exhausted = stamina.isExhausted();
+}
+```
 
-This method returns accurate value when called for a local player on Client side,
-but if called for other players in multi-player game or on server side, whether the value is accurate is not guaranteed
-because of its synchronization system.
+#### Register your own stamina adaptor
 
----
+To register you own stamina type, you can use `com.alrex.parcool.api.stamina.RegisterParCoolStaminaTypeEvent`.
 
-##### `int getMaxValue()`
+This event is fired on loading ParCool mod, so you have to register your handler before it's fired.
 
-It returns max value of stamina.
+ParCool also internally use this event for register custom stamina for external mod support. Please use them as
+reference.
 
----
+#### Render HUD Event
 
-##### `boolean isExhausted`
-
-It returns whether the stamina is in exhausted state.
-
----
-
-##### `@Environment(EnvType.CLIENT) void setValue(int value)`
-
-It sets current value.
-
-###### Caution
-
-This method can be called only for a local player on client side
-
----
-
-##### `@Environment(EnvType.CLIENT) void consume(int value)`
-
-It consumes stamina by passed value.
-
-###### Caution
-
-This method can be called only for a local player on client side
-
----
-
-##### `@Environment(EnvType.CLIENT) void recover(int value)`
-
-It recovers stamina by passed value.
-
-###### Caution
-
-This method can be called only for a local player on client side
-
----
-
-## Limitations API
-
-There is a dedicated page.
-Please read it.
-
-- <[Limitation Document](./limitations.md)>
-
----
-
-In addition to these, several other classes marked as APIs.
-
-Please check package `com.alrex.parcool.api.*`
+ParCool provides `RenderParCoolHUDEvent` fired when stamina hud is rendered.
+You can cancel it manually to overwrite hud design.

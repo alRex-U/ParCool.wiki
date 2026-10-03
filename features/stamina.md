@@ -12,4 +12,4 @@ Almost ParCool actions consume stamina, and it recovers in relatively short time
 You get these penalty when stamina is depleted.
 
 - Disable to do almost all ParCool movement
-- Disable to sprint, and cannot move quickly
+- Disable to sprint

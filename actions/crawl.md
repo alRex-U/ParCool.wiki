@@ -12,7 +12,7 @@ There are derived skill called [Slide](#slide). Please see below section.
 ### 🖱️- How to use -
 
 - Press *Crawl* key
-    - *Crawl* key is normally mapped to C key
+  - *Crawl* key is normally mapped to C key
 
 ---
 
@@ -20,10 +20,10 @@ There are derived skill called [Slide](#slide). Please see below section.
 
 ![Slide](https://github.com/alRex-U/ParCool/wiki/resources/actions/Slide.png)
 
-**Slide** is an action derived from [Crawl](crawl.md). You can go through narrow space quickly.
+**Slide** is an action derived from [Crawl](crawl). You can go through narrow space quickly.
 
 Crawl make you slow down, but Slide keep your velocity although its continuable duration is limited.
 
 ### 🖱️- How to use -
 
-- do Crawl while doing [Fast Run](fast_run.md)
+- do Crawl while doing [Fast Run](fast_run)

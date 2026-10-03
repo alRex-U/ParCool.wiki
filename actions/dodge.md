@@ -9,13 +9,7 @@ Player gain invulnerable frames while doing Dodge. Except some damage type, play
 The invulnerable duration is quite short so it may be difficult to utilize it well, but it possibly saves your life when
 surrounded by enemies?
 
-### How to use
-
-#### Type 1
+### 🖱️- How to use -
 
 - Press movement key and *Dodge* key
     - *Dodge* key is normally mapped to R key
-
-#### Type 2 (necessary to enable in config)
-
-- Press movement keys twice quickly (unusable with forward key)

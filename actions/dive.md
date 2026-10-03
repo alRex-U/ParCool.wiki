@@ -12,7 +12,7 @@ This can be also started in air, although enough falling time.
 
 #### Standard
 
-- Jump into enough space or water while doing [Fast Run](fast_run.md)
+- Jump into enough space or water while doing [Fast Run](fast_run)
 
 #### In case of starting in air
 
@@ -33,3 +33,4 @@ Whenever you can stop sky-dive by pressing jump key again.
 ### 🖱️- How to use -
 
 - Press *jump* key while doing [Dive](#dive)
+- Press *Crawl* key while falling

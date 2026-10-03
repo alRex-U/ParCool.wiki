@@ -4,7 +4,7 @@
 
 However, you cannot gain height when kicking icy blocks!
 
-This skill is possible to be triggered while doing [Horizontal Wall Run](h_wall_run.md).
+This skill is possible to be triggered while doing [Horizontal Wall Run](h_wall_run).
 
 ### 🖱️- How to use -
 
