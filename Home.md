@@ -19,6 +19,7 @@ If you are a beginner of this mod, I recommend to read [overview](overview)!
 - [Overview for beginners](overview)
 - [FAQ](faq)
 - Added System / Item / Facility
+  - [Skilltree](skilltree)
   - [Stamina](stamina)
   - [Zipline](zipline)
   - [Grapple](grapple)

@@ -10,6 +10,7 @@ I hope you enjoy ParCool mod!
 ## Index
 
 - [Stamina](#stamina)
+- [Skilltree](#skilltree)
 - [Fast Run](#fast-run---the-basic-movement)
     - Basis of ParCool
 - [Vault](#vault---getting-over-it)
@@ -41,6 +42,20 @@ You get these penalty when stamina is depleted.
 
 - Disable to do almost all ParCool movement
 - Disable to sprint, and cannot move quickly
+
+---
+
+## Skilltree
+
+ParCool provides **Skill Tree** system. Press *Open Setting / Skilltree* (*Alt + P*) to open Skill Tree menu.
+
+You can unlock ParCool features from skill tree by consuming your experience.
+
+All unlock-able actions are displayed in the largest area of screen.
+You can select what you want to check its status.
+
+When you click action icons, the selected action will be displayed on right of screen.
+You should find the unlock cost there. If you have enough experience to unlock it, you can press unlock button.
 
 ---
 
