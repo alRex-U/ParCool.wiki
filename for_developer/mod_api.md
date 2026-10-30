@@ -97,5 +97,5 @@ reference.
 
 #### Render HUD Event
 
-ParCool provides `RenderParCoolHUDEvent` fired when stamina hud is rendered.
+ParCool provides `ParCoolHUDEvent` fired when stamina hud is rendered.
 You can cancel it manually to overwrite hud design.
